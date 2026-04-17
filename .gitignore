@@ -1,0 +1,26 @@
+# Local secrets and machine-specific config
+.env
+.env.*
+!.envtemplate
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store

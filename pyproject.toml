@@ -1,0 +1,10 @@
+[project]
+name = "nanomcp"
+version = "0.1.0"
+description = "A tiny hand-written MCP demo without the MCP Python SDK."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+nanomcp = "nanomcp.cli:main"
+

@@ -1,0 +1,13 @@
+# Copy this file to .env and fill in local values.
+# .env is intentionally gitignored because it may contain secrets.
+
+OPENAI_API_KEY=
+OPENAI_BASE_URL=https://api.openai.com/v1
+NANOMCP_MODEL=gpt-4.1-mini
+NANOMCP_TIMEZONE=Asia/Shanghai
+
+# Optional: limit file search to a custom root.
+# NANOMCP_FILE_ROOT=/Users/szf/Desktop
+
+# Optional: try live wttr.in weather instead of deterministic demo weather.
+# NANOMCP_LIVE_WEATHER=1
